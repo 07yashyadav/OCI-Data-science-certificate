@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+PRODID:-//Microsoft Corporation//Outlook 10.0 MIMEDIR//EN
+VERSION:2.0
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:GMT
+BEGIN:STANDARD
+DTSTART:16010101T000000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+TZNAME:UTC
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+ORGANIZER;CN="Oracle Certification Program":MAILTO:no-reply@oracle.com
+ATTENDEE;CN="Yash Yadav";ROLE=REQ-PARTICIPANT;RSVP=TRUE:MAILTO:yashthibgoan@gmail.com
+LAST-MODIFIED:20250820T131414
+DESCRIPTION:Hi Yash Yadav,\n\nPlease find your exam details below -\n\n    Exam: Oracle Cloud Infrastructure 2025 Data Science Professional (1Z0-1110-25)\n    Exam Event ID: 250854463\n    Date: AUG 22, 2025\n    Exam Check-in Time: 02:00 PM\n    Exam Start Time: 02:30 PM (Asia/Kolkata)\n    Exam Length: 95 mins\n\nBest wishes!\n
+UID:20250822T083000659058843@oracle.com
+X-ALT-DESC;FMTTYPE=text/html:<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40"><head><meta name=Generator content="Microsoft Word 15 (filtered medium)">
+                              <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="BZ25N-LFQX9-EELAZ-WGGFQ-3K6BM",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"BZ25N-LFQX9-EELAZ-WGGFQ-3K6BM",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="cookiepresent",n="uakhwcix2t7fg2ffzita-f-23e0f9803-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"39","ak.cp":"763188","ak.ai":parseInt("491950",10),"ak.ol":"0","ak.cr":56,"ak.ipv":4,"ak.proto":"h2","ak.rid":"6e56412","ak.r":37488,"ak.a2":e,"ak.m":"dscx","ak.n":"essl","ak.bpcip":"160.20.123.0","ak.cport":58341,"ak.gh":"23.212.254.118","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1755695654","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==QRgBQ2LIYOKf42IgOahhNLTBCpzJaLsk4ORy3x9cM6bvlCu1wg1TfAkPqI2LsYG2baa+cyO9muz3+nBELOJ6coRsBhgcXRz4/xSoxcabEXHugdnXglUx8azaH3Kq2T3PiOZ8t0TjSAnV22gK9xkXzLmx4vCce3z5AdePLBY933S49XMIrJp2Omi692LCwtqUDGeboNYUllXzwJf+AFD2s+9ofVXIrXe17s+2Yo4OcEboK8Z2z3uRB+4b0f1dI9bPv/es4rbNUmRRYsGiFYfx9r22npug3cPEHGgdnrIhtyWqyODRN1w0Pum4qa3jrAb8RWHzbusekuEVFjazCgh1Sqf6PKwz2X5Qwo/LcbIo1xrg9EvwS4PJfZSwQaLb/u5q0lql+N1tfkBqdvWDE+Q+JjvcFYAc0QBGb2EIvEKyeLY=","ak.pv":"87","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head><body><p style='font-size: 16px'>Hi Yash Yadav,</p><p style='font-size: 16px'>Please find your exam details below - </p><ul>	<li><strong>Exam:</strong> Oracle Cloud Infrastructure 2025 Data Science Professional (1Z0-1110-25)</li>	<li><strong>Exam Event ID:</strong> 250854463</li>	<li><strong>Date:</strong> AUG 22, 2025</li>	<li><strong>Exam Check-in Time:</strong> 02:00 PM</li>	<li><strong>Exam Start Time:</strong> 02:30 PM (Asia/Kolkata)</li>	<li><strong>Exam Length:</strong> 95 mins</li></ul><p style='font-size: 16px'>Best wishes!</p></body></html>
+DTSTAMP:20250820T131414
+DTSTART;TZID="UTC":20250822T083000
+DTEND;TZID="UTC":20250822T103500
+TRANSP:OPAQUE
+SEQUENCE:0
+SUMMARY:Oracle Cloud Infrastructure 2025 Data Science Professional (1Z0-1110-25)
+LOCATION:https://mylearn.oracle.com/api/authorization/login?returnurl=https://mylearn.oracle.com/exam/-/35644/148374/243362
+CLASS:PUBLIC
+PRIORITY:5
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
